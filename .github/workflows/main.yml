@@ -29,7 +29,9 @@ jobs:
 
       - name: Capacitor sinxronizasiyası
         run: npx cap sync android
+       name: Androit platformunu əlavə et 
 
+       run: npx cap add android
       - name: Keystore faylını bərpa et
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}

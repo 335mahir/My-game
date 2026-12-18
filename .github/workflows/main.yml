@@ -25,7 +25,7 @@ jobs:
           java-version: '17'
 
       - name: Paketləri quraşdır
-        run: npm ci
+        run: npm install
 
       - name: Capacitor sinxronizasiyası
         run: npx cap sync android
